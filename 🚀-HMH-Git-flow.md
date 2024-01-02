@@ -4,7 +4,8 @@
 > 
 
 ### Branch 전략
-![gitbranch](https://github.com/Team-HMH/HMH-iOS/assets/68178395/81d2ab4a-7b28-41d5-8274-e7a78ca884ba)
+![gitbranch](https://github.com/Team-HMH/HMH-iOS/assets/68178395/4f14b24e-ea22-42d0-a6e9-6d6147971b46)
+
 
 1. 각자 작업할 브랜치를 `develop`에서 생성합니다. 
 - 작업이 길어질 경우, 1) develop checkout 2) Merge develop into `내 브랜치`
