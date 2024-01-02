@@ -284,7 +284,7 @@ class MovieRatingViewController: UITableViewController {
 
 ## 2-5. self
 
-사용을 지향하고, **오류가 발생할 때 / 꼭 필요할때만 사용해주세요**
+사용을 지양하고, **오류가 발생할 때 / 꼭 필요할때만 사용해주세요**
 
 ## 2-6. 주석
 
