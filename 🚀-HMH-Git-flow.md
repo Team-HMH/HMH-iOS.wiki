@@ -3,9 +3,8 @@
 > **default 브랜치 : develop**
 > 
 
-### Branch 전략
+### Git Flow
 ![gitbranch](https://github.com/Team-HMH/HMH-iOS/assets/68178395/4f14b24e-ea22-42d0-a6e9-6d6147971b46)
-
 
 1. 각자 작업할 브랜치를 `develop`에서 생성합니다. 
 - 작업이 길어질 경우, 1) develop checkout 2) Merge develop into `내 브랜치`
@@ -13,13 +12,13 @@
 2. 작업이 끝난 후 Pull Request를 통해  2개의 Approve를 받은 브랜치를 `develop`에 merge합니다.
 3. Release Version을 업데이트할 때 `main` 브랜치를 사용합니다. 
 
+### Branch Role
 
-```swift
-main - release 관리 
-develop - 머지용 (default)
-feat - 각자 사용하는 브랜치
-```
-### 브랜치 네이밍 규칙
+- main : release 관리, 버전 관리를 위한 브랜치
+- develop(**default**) : feature 작업을 합치는 브랜치, 다음 출시 버전을 개발하는 브랜치
+- feature : 단위 기능을 개발하는 브랜치, 완료되면 develop에 머지됨
+
+### Branch naming role
 
 `prefix` /`#issueNumber`/ `작업한 view`
 
@@ -38,7 +37,7 @@ feat - 각자 사용하는 브랜치
 feat/#1-calendarView
 ```
 
-## 2️⃣ 이슈
+## 2️⃣ Issue
 
 - `필수` : Assignees(본인), Labels, Project, MileStone 설정 필수
 - **이슈 생성 후 Project의 status, priority, Size를 설정해주세요!**
@@ -55,8 +54,7 @@ feat/#1-calendarView
 - [Set] → 세팅할 시
 - [Network] → api 붙일때
 
-- 작업 설명
-
+- issue Template
 ```bash
 ---
 name: "🩷 issue template"
@@ -74,7 +72,6 @@ assignees: Zoe929
 ## 3️⃣ Pull Request
 
 ### PR 규칙
-
 - Feat [#이슈번호] 작업 설명
     1. `Assignee`에는 자기 자신 태그
     2. `Reviewers`에 iOS 팀원 모두 태그
@@ -82,7 +79,7 @@ assignees: Zoe929
     4. **스크린샷 필수!**
 - 2개의 Approve를 받을 경우 merge (본인이 직접 merge)
 
-
+- PR Template
 ```bash
 ## 작업 내용
 작업한 내용 쓰기
@@ -98,7 +95,7 @@ Gif나 스크린샷 필수로 넣어주세요.
 issue: #이슈넘버 
 ```
 
-## 4️⃣ 커밋 컨벤션
+## 4️⃣ Commit
 
 ```swift
 [prefix/#이슈넘버] 뷰 이름 - 작업 설명
@@ -115,14 +112,16 @@ ex. [Feat/#12] Home - 서치바 레이아웃
 |Delete| 파일 삭제 |
 |Fix| 버그 해결 |
 |Chore| 기타 |
+
 #### 규칙
 - 마침표, 특수기호는 사용하지 않는다.
 - 간결한 설명만 덧붙인다.
 - 프리픽 뒤에 정확히 내가 무엇을 했는지 적기
     - Home(어디서) - 서치바 레이아웃(무엇을)
         - UI 작업할 때 뷰컨 이름 ViewController 빼고 쓰기
-## 5️⃣ 코드리뷰
 
+## 5️⃣ Code Review
+뱅크샐러드의 코드리뷰 문화를 차용했습니다. 
 > **커뮤니케이션 비용을 줄이기 위한 Pn 룰**
 > - **P1: 꼭 반영해주세요 (Request changes)**
 >리뷰어는 PR의 내용이 서비스에 중대한 오류를 발생할 수 있는 가능성을 잠재하고 있는 등 중대한 코드 수정이 반드시 필요하다고 판단되는 경우, P1 태그를 통해 리> 뷰 요청자에게 수정을 요청합니다. 리뷰 요청자는 p1 태그에 대해 리뷰어의 요청을 반영하거나, 반영할 수 없는 합리적인 의견을 통해 리뷰어를 설득할 수 있어야 합니다.
@@ -134,4 +133,5 @@ ex. [Feat/#12] Home - 서치바 레이아웃
 > 작성자는 P4에 대해서는 아무런 의견을 달지 않고 무시해도 괜찮습니다. 해당 의견을 반영하는 게 좋을지 고민해 보는 정도면 충분합니다.
 > - **P5: 그냥 사소한 의견입니다 (Approve)**
 > 작성자는 P5에 대해 아무런 의견을 달지 않고 무시해도 괜찮습니다.
+
 [코드 리뷰 in 뱅크샐러드 개발 문화 | 뱅크샐러드](https://blog.banksalad.com/tech/banksalad-code-review-culture/)
