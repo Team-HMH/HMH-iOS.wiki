@@ -17,6 +17,14 @@
 ### Develop Enviroment 
 <img src="https://img.shields.io/badge/xcode 15.1-147EFB?style=flat-square&logo=Xcode&logoColor=white"/> <img src="https://img.shields.io/badge/iOS 15.0-000000?style=flat-square&logo=ios&logoColor=white"/>
 
+### 📚 Library
+| 사용 라이브러리 | 설명 | 
+| :-------- | :-------- |
+| Snapkit | codeBase의 autoLayout을 돕는 라이브러리 |
+| Then | codeBase로 UIComponent를 선언할 시 간소화하기 위해 사용 |
+| KingFisher | 서버 통신의 이미지를 가져오기 위한 라이브러리 |
+| KakaoSDK | (추후) 카카오 소셜 로그인시 사용 |
+
 ## 📁 Foldering
 ``` 
 ├── Application
