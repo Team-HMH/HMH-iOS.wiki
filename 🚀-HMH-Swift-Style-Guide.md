@@ -28,6 +28,7 @@
     - Tap(눌렀다 뗌)*은 `UIControlEvents`의 `.touchUpInside`에 대응하고, *Press(누름)*는 `.touchDown`에 대응합니다.
     - *will~*은 특정 행위가 일어나기 직전이고, *did~*는 특정 행위가 일어난 직후입니다.
     - *should~*는 일반적으로 `Bool`을 반환하는 함수에 사용됩니다.
+- API 관련 함수는 get, post, put, delete등의 접두사를 사용합니다. 
 - **좋은 예:**
     
     ```swift
@@ -81,6 +82,11 @@
 ## 1-5. **프로토콜**
 
 - 프로토콜의 이름에는 UpperCamelCase를 사용합니다.
+- Delegate일 경우 `Delegate` / 이외에는 `Protocol` 접미사를 사용해주세요
+
+```swift
+Protocol PickerDelegate { .. }
+```
 
 ## 1-6. 기타 네이밍
 
@@ -313,6 +319,8 @@ class MovieRatingViewController: UITableViewController {
         }
     }
     ```
-    
+- 상속되지 않는 `class`는 `final class`로 선언해주세요
+- `class` 안의 변수들은 `private`으로 선언해주세요
+- 강제 언래핑은 사용을 지양합니다.    
 
 **참고** [Style Share Swift Style Guide](https://github.com/StyleShare/swift-style-guide)
