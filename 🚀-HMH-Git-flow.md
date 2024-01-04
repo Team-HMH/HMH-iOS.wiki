@@ -5,12 +5,12 @@
 
 ### Git Flow
 ![gitbranch](https://github.com/Team-HMH/HMH-iOS/assets/68178395/4f14b24e-ea22-42d0-a6e9-6d6147971b46)
-
-1. 각자 작업할 브랜치를 `develop`에서 생성합니다. 
+1. 각자 작업할 브랜치를 `develop`에서 생성합니다. (**최신화 필수**)
 - 작업이 길어질 경우, 1) develop checkout 2) Merge develop into `내 브랜치`
 - 내 브랜치에 develop에 머지된 사항들이 업데이트 된다고 생각하면 됩니다!
-2. 작업이 끝난 후 Pull Request를 통해  2개의 Approve를 받은 브랜치를 `develop`에 merge합니다.
-3. Release Version을 업데이트할 때 `main` 브랜치를 사용합니다. 
+2. 커밋은 최대한 쪼개서 작성합니다.
+3. 작업이 끝난 후 Pull Request를 통해  2개의 Approve를 받은 브랜치를 `develop`에 merge합니다.
+4. Release Version을 업데이트할 때 `main` 브랜치를 사용합니다.
 
 ### Branch Role
 
@@ -101,6 +101,13 @@ issue: #이슈넘버
 [prefix/#이슈넘버] 뷰 이름 - 작업 설명
 ex. [Feat/#12] Home - 서치바 레이아웃
 ```
+- Merge develop into `내 브랜치` 시에는
+
+```
+[Merge] #issueNumber - pull develop 
+```
+
+- PR develop merge : 기본 머지 메시지
 - prefix와 함께 이슈 넘버를 기재해주세요!
 ### Prefix
 #### Prefix
